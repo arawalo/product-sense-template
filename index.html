@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Sense Interview Template</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <!-- Header with Toggle -->
+        <div class="full-width header-row">
+            <div class="centered-title">Product Sense Interview Template</div>
+            <div class="mode-toggle">
+                <span class="mode-label">Practice</span>
+                <label class="switch">
+                    <input type="checkbox" id="mode-switch">
+                    <span class="slider round"></span>
+                </label>
+                <span class="mode-label">Interview</span>
+            </div>
+
+            <!-- Interview Timer Widget (Always visible now) -->
+            <div id="interview-timer-widget" class="timer-widget">
+                <div class="timer-display">
+                    <span id="total-timer">00:00</span>
+                    <span class="timer-label">Total</span>
+                </div>
+                <div class="timer-controls">
+                    <button id="start-timer-btn" class="timer-btn start">▶ Start</button>
+                    <button id="stop-timer-btn" class="timer-btn stop" disabled>⏹ Stop</button>
+                    <button id="end-interview-btn" class="end-interview-btn">🏁 End</button>
+                    <button id="download-pdf-btn" class="timer-btn" style="background-color: #673AB7; color: white;">🖨️
+                        Print / PDF</button>
+                </div>
+                <div class="current-section-display">
+                    <span class="section-label">Current:</span>
+                    <span id="current-section-name">None</span>
+                    <span id="current-section-timer">00:00</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Question Row -->
+        <div class="left-col">
+            <div class="question-box">
+                <div class="q-label">Interview Question</div>
+                <input type="text" class="q-input" placeholder="Enter interview question...">
+            </div>
+        </div>
+        <div class="right-col"></div>
+
+        <!-- Existing/New Row -->
+        <div class="left-col">
+            <div class="exist-new-box">
+                <span style="font-weight: bold; margin-right: 20px;">Existing / New</span>
+                <label><input type="radio" name="exist_new" value="existing"> Existing</label>
+                <label style="margin-left: 15px;"><input type="radio" name="exist_new" value="new"> New</label>
+            </div>
+            <div class="interstitial-text">Before I dive in, would like to make some up front assumptions if that works
+                for you? 👇</div>
+        </div>
+        <div class="right-col">
+            <div class="tip-card">
+                <div class="tip-icon">💡</div>
+                <div>
+                    <strong>Tip:</strong> Before starting, determine whether this is improving an existing product vs
+                    building a new product.
+                    This will help inform the segments, problems, and solution space.
+                </div>
+            </div>
+        </div>
+
+        <!-- Assumptions Row -->
+        <div class="left-col">
+            <div class="section">
+                <div class="section-header bg-assum-h">
+                    <div class="timer-badge">🟣 &lt;1 min</div>
+                    <div class="section-title">Assumptions</div>
+                </div>
+                <div class="section-body bg-assum-b">
+                    <textarea class="auto-expand" style="min-height: 120px;"
+                        placeholder="List your assumptions here..."></textarea>
+                </div>
+            </div>
+            <div class="interstitial-text">
+                I'd like to start by describing the product, why it exists, why the company would care about investing
+                in it, and set a placeholder mission statement for the product.<br><br>
+                Then, I'll break down the audience for this product and define a segment to focus on.<br><br>
+                From there, I'll identify key Problems for that segment along a user journey and prioritize one.<br><br>
+                I'll then brainstorm solutions before picking one. If we have time, I'd love to describe the v1 for this
+                solution.<br><br>
+                Does this sound like a good plan for our time together?
+            </div>
+        </div>
+        <div class="right-col">
+            <div class="tip-card">
+                <div class="tip-icon">💡</div>
+                <div>
+                    <strong>Tip:</strong> clarify the prompt means something specific, narrow in on geography/market to
+                    serve, and if it makes sense, state an assumption that you'll want to build within the [parent
+                    company] ecosystem
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Motivation/Mission Row -->
+        <div class="left-col">
+            <div class="section">
+                <div class="section-header bg-motiv-h">
+                    <div class="timer-badge">🟠 2-3 min</div>
+                    <div class="section-title">Motivation/Mission</div>
+                </div>
+                <div class="section-body bg-motiv-b grid-rows">
+                    <div class="grid-row-item">
+                        <div class="row-label">Describe the product</div>
+                        <textarea class="auto-expand" placeholder="Describe the product..."></textarea>
+                    </div>
+                    <div class="grid-row-item">
+                        <div class="row-label">Why does it matter</div>
+                        <textarea class="auto-expand" placeholder="Why does it matter..."></textarea>
+                    </div>
+                    <div class="grid-row-item no-border">
+                        <div class="row-label">Placeholder mission statement</div>
+                        <textarea class="auto-expand" placeholder="Mission statement..."></textarea>
+                    </div>
+                </div>
+            </div>
+            <div class="interstitial-text">I'll now take a minute to define the ecosystem players and pick one to go
+                deep on with segmentation. Sound good? 👇</div>
+        </div>
+        <div class="right-col">
+            <div class="tip-card">
+                <div class="tip-icon">💡</div>
+                <div>
+                    <strong>Tip:</strong> Describe the product by providing an overview of its basic features.
+                </div>
+            </div>
+            <div class="tip-card">
+                <div class="tip-icon">💡</div>
+                <div>
+                    <strong>Tips:</strong> (1) Touch on competitive landscape, how it ties to the company's mission. (2)
+                    Connect to something sexy in the product/meaningful in the world, what people do before it existed
+                    and why life is better now.
+                </div>
+            </div>
+        </div>
+
+        <!-- Audience Row -->
+        <div class="left-col">
+            <div class="section">
+                <div class="section-header bg-aud-h">
+                    <div class="timer-badge">🔵 10 min</div>
+                    <div class="section-title">Target Audience</div>
+                </div>
+
+                <div class="section-body bg-aud-b grid-rows">
+                    <div class="grid-row-item">
+                        <div class="row-label">Ecosystem Players (stakeholders)</div>
+                        <textarea class="auto-expand" placeholder="List ecosystem players..."></textarea>
+                    </div>
+                    <div class="grid-row-item no-border">
+                        <div class="row-label">Selected Ecosystem Group with rationale</div>
+                        <textarea class="auto-expand" placeholder="Selected group and rationale..."></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="interstitial-text">I'll now take a couple minutes to formulate some potential segments and pick
+                one. Sound good? 👇</div>
+
+            <!-- Segmentation Details Table -->
+            <div class="section">
+                <div class="section-body bg-aud-b grid-rows">
+                    <div class="grid-row-item">
+                        <div class="row-label">Motivational Groupings (optional)</div>
+                        <textarea class="auto-expand" placeholder="Optional motivational groupings..."></textarea>
+                    </div>
+                    <div class="grid-row-item">
+                        <div class="row-label">Segmentation Heuristics</div>
+                        <textarea class="auto-expand" placeholder="List heuristics..."></textarea>
+                    </div>
+                </div>
+
+                <!-- Segmentation Table Header -->
+                <div class="table-header bg-aud-h">
+                    <div class="col-60">Segmentation</div>
+                    <div class="col-20">Reach/Size</div>
+                    <div class="col-20">Underserved Degree</div>
+                </div>
+
+                <!-- Segments -->
+                <div class="table-row bg-aud-b">
+                    <div class="col-60">
+                        <div class="row-label-inline">Segment 1</div>
+                        <textarea class="auto-expand" placeholder="Describe segment..."></textarea>
+                    </div>
+                    <div class="col-20 center-content">
+                        <select class="rating-select">
+                            <option></option>
+                            <option>High</option>
+                            <option>Med</option>
+                            <option>Low</option>
+                        </select>
+                    </div>
+                    <div class="col-20 center-content">
+                        <select class="rating-select">
+                            <option></option>
+                            <option>High</option>
+                            <option>Med</option>
+                            <option>Low</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="table-row bg-aud-b">
+                    <div class="col-60">
+                        <div class="row-label-inline">Segment 2</div>
+                        <textarea class="auto-expand" placeholder="Describe segment..."></textarea>
+                    </div>
+                    <div class="col-20 center-content">
+                        <select class="rating-select">
+                            <option></option>
+                            <option>High</option>
+                            <option>Med</option>
+                            <option>Low</option>
+                        </select>
+                    </div>
+                    <div class="col-20 center-content">
+                        <select class="rating-select">
+                            <option></option>
+                            <option>High</option>
+                            <option>Med</option>
+                            <option>Low</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="table-row bg-aud-b">
+                    <div class="col-60">
+                        <div class="row-label-inline">Segment 3</div>
+                        <textarea class="auto-expand" placeholder="Describe segment..."></textarea>
+                    </div>
+                    <div class="col-20 center-content">
+                        <select class="rating-select">
+                            <option></option>
+                            <option>High</option>
+                            <option>Med</option>
+                            <option>Low</option>
+                        </select>
+                    </div>
+                    <div class="col-20 center-content">
+                        <select class="rating-select">
+                            <option></option>
+                            <option>High</option>
+                            <option>Med</option>
+                            <option>Low</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top: 10px; text-align: center;">
+                <button id="open-seg-tips-btn" class="secondary-btn">💡 Segmentation Strategy Tips</button>
+            </div>
+        </div>
+        <div class="right-col">
+            <div class="tip-card">
+                <div class="tip-icon">💡</div>
+                <div>
+                    <strong>Tip:</strong> Before going deep on segmentation, identify the key players in the ecosystem.
+                    These are groups with with incentives / skin in the game.
+                </div>
+            </div>
+            <div class="tip-card">
+                <div class="tip-icon">💡</div>
+                <div>
+                    <strong>Tip:</strong> Pick ecosystem group that sets you up for success later and make sure you have
+                    good rationale to share with interviewer. <br><br>E.g. demand vs supply in a 2-sided marketplace
+                </div>
+            </div>
+
+            <div style="height: 100px;"></div>
+
+            <div class="tip-card">
+                <div class="tip-icon">💡</div>
+                <div>
+                    <strong>Tip:</strong> use motivations, lifestyle, behaviors, usage patterns (can combine with
+                    demographics if helpful)
+                </div>
+            </div>
+
+            <div class="checklist-card">
+                <div class="checklist-title">Segmentation Checklist</div>
+                <label class="check-item"><input type="checkbox"> Behavior-based</label>
+                <label class="check-item"><input type="checkbox"> Mutually exclusive</label>
+                <label class="check-item"><input type="checkbox"> Avoid niches</label>
+            </div>
+        </div>
+
+
+        <!-- Problems Row -->
+        <div class="left-col">
+            <div class="interstitial-text">Let me take a couple minutes to think through the user journey for the
+                persona we picked and identify a few key problems they might encounter. Then, I'd like to prioritize one
+                problem to brainstorm potential solutions. ... sound good?</div>
+            <div class="section">
+                <div class="section-header bg-prob-h">
+                    <div class="timer-badge">🔴 10 min</div>
+                    <div class="section-title">Problem Identification</div>
+                </div>
+
+                <div class="section-body bg-prob-b grid-rows">
+                    <div class="grid-row-item">
+                        <div class="row-label">Selected Persona</div>
+                        <textarea class="auto-expand" placeholder="Describe the selected persona..."></textarea>
+                    </div>
+                    <div class="grid-row-item no-border">
+                        <div class="row-label">User Journey</div>
+                        <textarea class="auto-expand" style="min-height: 150px;"
+                            placeholder="Daily Life Journey:&#10;&#10;Morning:&#10;&#10;Afternoon:&#10;&#10;Evening:"></textarea>
+                    </div>
+                </div>
+
+                <!-- Problem Table Header -->
+                <div class="table-header bg-prob-h border-top">
+                    <div class="col-60">Problems along the journey</div>
+                    <div class="col-20">Frequency</div>
+                    <div class="col-20">Severity</div>
+                </div>
+
+                <!-- Problems -->
+                <div class="table-row bg-prob-b">
+                    <div class="col-60">
+                        <div class="row-label-inline">Problem 1</div>
+                        <textarea class="auto-expand" placeholder="Describe problem..."></textarea>
+                    </div>
+                    <div class="col-20 center-content">
+                        <select class="rating-select">
+                            <option></option>
+                            <option>High</option>
+                            <option>Med</option>
+                            <option>Low</option>
+                        </select>
+                    </div>
+                    <div class="col-20 center-content">
+                        <select class="rating-select">
+                            <option></option>
+                            <option>High</option>
+                            <option>Med</option>
+                            <option>Low</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="table-row bg-prob-b">
+                    <div class="col-60">
+                        <div class="row-label-inline">Problem 2</div>
+                        <textarea class="auto-expand" placeholder="Describe problem..."></textarea>
+                    </div>
+                    <div class="col-20 center-content">
+                        <select class="rating-select">
+                            <option></option>
+                            <option>High</option>
+                            <option>Med</option>
+                            <option>Low</option>
+                        </select>
+                    </div>
+                    <div class="col-20 center-content">
+                        <select class="rating-select">
+                            <option></option>
+                            <option>High</option>
+                            <option>Med</option>
+                            <option>Low</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="table-row bg-prob-b">
+                    <div class="col-60">
+                        <div class="row-label-inline">Problem 3</div>
+                        <textarea class="auto-expand" placeholder="Describe problem..."></textarea>
+                    </div>
+                    <div class="col-20 center-content">
+                        <select class="rating-select">
+                            <option></option>
+                            <option>High</option>
+                            <option>Med</option>
+                            <option>Low</option>
+                        </select>
+                    </div>
+                    <div class="col-20 center-content">
+                        <select class="rating-select">
+                            <option></option>
+                            <option>High</option>
+                            <option>Med</option>
+                            <option>Low</option>
+                        </select>
+                    </div>
+                </div>
+
+            </div>
+            <div style="margin-top: 10px; text-align: center;">
+                <button id="open-prob-tips-btn" class="secondary-btn">💡 Problem Prioritization Tips</button>
+            </div>
+        </div>
+        <div class="right-col">
+            <div class="tip-card">
+                <div class="tip-icon">💡</div>
+                <div>
+                    <strong>Tip:</strong> Outline key steps of the user journey. Then identify key problems at different
+                    stages of the journey to ensure uniqueness of problems.
+                </div>
+            </div>
+
+            <div class="checklist-card">
+                <div class="checklist-title">Problem Checklist</div>
+                <label class="check-item"><input type="checkbox"> People problems</label>
+                <label class="check-item"><input type="checkbox"> Unique</label>
+                <label class="check-item"><input type="checkbox"> Prevent realizing mission/value</label>
+            </div>
+        </div>
+
+        <!-- Solutions Row (Green) -->
+        <div class="left-col">
+            <div class="interstitial-text">Let me take a couple minutes to brainstorm potential solutions for the
+                problem we picked. Then, I'd like to prioritize one solution and share how I might de-scope the first
+                version of the solution to ship an MVP and a couple key risks to consider. ... sound good?</div>
+            <div class="section">
+                <div class="section-header bg-sol-h">
+                    <div class="timer-badge">🟢 10 min</div>
+                    <div class="section-title">Solutions</div>
+                </div>
+
+                <!-- Solution Table Header -->
+                <div class="table-header bg-sol-b border-bottom">
+                    <div class="col-60">Solutions</div>
+                    <div class="col-20">Impact</div>
+                    <div class="col-20">Effort</div>
+                </div>
+
+                <!-- Solutions -->
+                <div class="table-row bg-sol-b">
+                    <div class="col-60">
+                        <div class="row-label-inline">Solution 1</div>
+                        <textarea class="auto-expand" placeholder="Describe solution..."></textarea>
+                    </div>
+                    <div class="col-20 center-content">
+                        <select class="rating-select">
+                            <option></option>
+                            <option>High</option>
+                            <option>Med</option>
+                            <option>Low</option>
+                        </select>
+                    </div>
+                    <div class="col-20 center-content">
+                        <select class="rating-select">
+                            <option></option>
+                            <option>High</option>
+                            <option>Med</option>
+                            <option>Low</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="table-row bg-sol-b">
+                    <div class="col-60">
+                        <div class="row-label-inline">Solution 2</div>
+                        <textarea class="auto-expand" placeholder="Describe solution..."></textarea>
+                    </div>
+                    <div class="col-20 center-content">
+                        <select class="rating-select">
+                            <option></option>
+                            <option>High</option>
+                            <option>Med</option>
+                            <option>Low</option>
+                        </select>
+                    </div>
+                    <div class="col-20 center-content">
+                        <select class="rating-select">
+                            <option></option>
+                            <option>High</option>
+                            <option>Med</option>
+                            <option>Low</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="table-row bg-sol-b">
+                    <div class="col-60">
+                        <div class="row-label-inline">Solution 3</div>
+                        <textarea class="auto-expand" placeholder="Describe solution..."></textarea>
+                    </div>
+                    <div class="col-20 center-content">
+                        <select class="rating-select">
+                            <option></option>
+                            <option>High</option>
+                            <option>Med</option>
+                            <option>Low</option>
+                        </select>
+                    </div>
+                    <div class="col-20 center-content">
+                        <select class="rating-select">
+                            <option></option>
+                            <option>High</option>
+                            <option>Med</option>
+                            <option>Low</option>
+                        </select>
+                    </div>
+                </div>
+
+            </div>
+            <div class="interstitial-text">Tip: After picking a solution, if you have time, describe how you might
+                de-scope the first version of the solution to ship an MVP and a couple key risks you would monitor.
+            </div>
+        </div>
+
+        <!-- V1 & Risks Row -->
+        <div class="left-col">
+            <div class="section">
+                <div class="section-header bg-sol-h">
+                    <div class="timer-badge">🟢 5 min</div>
+                    <div class="section-title">V1 Implementation & Risks</div>
+                </div>
+                <div class="section-body bg-sol-b grid-rows">
+                    <div class="grid-row-item">
+                        <div class="row-label">V1 Scope (MVP)</div>
+                        <textarea class="auto-expand" placeholder="Describe V1 scope and features..."></textarea>
+                    </div>
+                    <div class="grid-row-item no-border">
+                        <div class="row-label">Key Risks & Mitigations</div>
+                        <textarea class="auto-expand" placeholder="List risks and how to mitigate them..."></textarea>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="right-col">
+            <div class="tip-card">
+                <div class="tip-icon">💡</div>
+                <div>
+                    <strong>Tip:</strong> Outline a concrete v1 implementation of your chosen solution with sufficient
+                    detail to demonstrate feasibility. Explain how users would discover and engage with your solution,
+                    considering integration within existing product experiences and initial distribution strategy.
+                </div>
+            </div>
+        </div>
+        <div class="right-col">
+            <div class="checklist-card">
+                <div class="checklist-title">Solution Checklist</div>
+                <label class="check-item"><input type="checkbox" style="margin-top: 3px;"> <span><strong>Creative
+                            divergence and defensibility:</strong> Generate truly innovative approaches that would
+                        surprise interviewers with their originality while articulating what makes your solution
+                        difficult for competitors to replicate.</span></label>
+                <label class="check-item"><input type="checkbox" style="margin-top: 3px;"> <span><strong>Ecosystem
+                            integration:</strong> Demonstrate how your solution creates network effects or virtuous
+                        cycles within the company’s broader product ecosystem, showing systems thinking beyond the
+                        immediate problem.</span></label>
+                <label class="check-item"><input type="checkbox" style="margin-top: 3px;"> <span><strong>User
+                            transformation vision:</strong> Describe how your solution fundamentally changes the user’s
+                        experience from their current state, with a compelling roadmap for how it could evolve beyond v1
+                        to create even greater impact.</span></label>
+            </div>
+
+            <div style="margin-top: 20px; text-align: center;">
+                <button id="open-tips-btn" class="secondary-btn">💡 View Advanced Practice Exercises</button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Modal for Advanced Tips -->
+    <div id="tips-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Targeted Practice Exercises</h2>
+            <p>To strengthen your solution development skills and deliver more compelling responses in your interviews,
+                consider these targeted practice exercises:</p>
+
+            <h3>Solution Brainstorming Drills</h3>
+            <p>Practice generating 3 meaningfully different solutions to the same problem within 5 minutes, focusing on
+                approaches that tackle the problem from completely different angles rather than variations of the same
+                idea.</p>
+
+            <h3>Company Capability Matching</h3>
+            <p>For each solution you brainstorm, explicitly connect it to specific strengths or assets of the company
+                you’re interviewing with (e.g. their technology, user base, or distribution channels), ensuring that the
+                solutions leverage unique competitive advantages.</p>
+
+            <h3>Impact-Effort Prioritization</h3>
+            <p>Create a simple 2x2 grid with axes for impact and effort, forcing yourself to place each solution in a
+                specific quadrant with clear reasoning for your placement, then practicing how you would verbally
+                explain this prioritization.</p>
+
+            <hr>
+
+            <p><em>After developing and prioritizing solutions that address your target audience’s problems, you’ve now
+                    completed the core framework for product sense interviews. Taking this structured approach from
+                    product motivation through solution development demonstrates to interviewers that you can think
+                    strategically about products while remaining focused on solving real user problems.</em></p>
+        </div>
+    </div>
+
+    <!-- Modal for Segmentation Tips -->
+    <div id="seg-tips-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-seg">&times;</span>
+            <h2>Developing Meaningful Segments</h2>
+            <p>When developing segments, look for meaningful differences in behaviors, needs, and contexts. Start with
+                understanding core motivations: why people use or would use your product. These motivations inform more
+                specific segmentation criteria such as:</p>
+            <ul>
+                <li><strong>Primary motivations:</strong> What fundamental goals drive their behavior?</li>
+                <li><strong>Behavioral patterns:</strong> How frequently and in what ways do they interact with similar
+                    products?</li>
+                <li><strong>Context of use:</strong> Where, when, and how do they engage with the product/experience?
+                </li>
+                <li><strong>Expertise level:</strong> Are they novices, intermediate users, or experts?</li>
+                <li><strong>Resource constraints:</strong> What limitations (time, money, knowledge, space) affect their
+                    usage?</li>
+                <li><strong>Goals and outcomes:</strong> What specific results are they trying to achieve?</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Modal for Problem Tips -->
+    <div id="prob-tips-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-prob">&times;</span>
+            <h2>Problem Prioritization Framework</h2>
+            <p><strong>Systems-thinking depth:</strong> Connect surface problems to underlying causes, showing deeper
+                understanding beyond visible symptoms and creating opportunities for more impactful solutions.</p>
+            <p>Once you’ve identified meaningful problems (I recommend three to avoid burning too much time), prioritize
+                one based on two key dimensions:</p>
+            <ul>
+                <li><strong>Severity:</strong> How much pain the problem causes when it occurs.</li>
+                <li><strong>Frequency:</strong> How often it happens for your target user.</li>
+            </ul>
+        </div>
+        </ul>
+    </div>
+    </div>
+
+    <!-- Modal for Interview Summary -->
+    <div id="summary-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-summary">&times;</span>
+            <h2>Interview Summary</h2>
+            <div id="summary-content">
+                <!-- Time breakdown will be injected here -->
+            </div>
+            <div style="margin-top: 20px; text-align: right;">
+                <button class="secondary-btn"
+                    onclick="document.getElementById('summary-modal').style.display='none'">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
